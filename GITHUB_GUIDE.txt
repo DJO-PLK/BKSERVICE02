@@ -1,0 +1,151 @@
+# 📚 Guide : Mettre votre projet sur GitHub
+
+## Étape 1 : Installer Git
+
+### Sur Windows
+1. Téléchargez Git : https://git-scm.com/download/win
+2. Lancez l'installateur et suivez les instructions par défaut
+3. Redémarrez votre ordinateur
+
+### Vérifier l'installation
+Ouvrez PowerShell/CMD et tapez :
+```
+git --version
+```
+
+---
+
+## Étape 2 : Créer un compte GitHub
+
+1. Allez sur https://github.com/signup
+2. Remplissez le formulaire d'inscription
+3. Vérifiez votre email
+4. Connectez-vous
+
+---
+
+## Étape 3 : Créer un nouveau repository sur GitHub
+
+1. Connectez-vous à GitHub
+2. Cliquez sur l'icône **+** en haut à droite
+3. Sélectionnez **New repository**
+4. Remplissez les informations :
+   - **Repository name** : `bk-service` (ou le nom que vous voulez)
+   - **Description** : `Système de gestion des camions BK Service`
+   - **Visibility** : Public (ou Private selon votre préférence)
+5. Cliquez sur **Create repository**
+
+---
+
+## Étape 4 : Configurer Git localement
+
+Ouvrez PowerShell et exécutez ces commandes :
+
+```powershell
+# Configurez votre nom d'utilisateur
+git config --global user.name "Votre Nom"
+
+# Configurez votre email
+git config --global user.email "votre.email@exemple.com"
+```
+
+---
+
+## Étape 5 : Initialiser le projet et pousser sur GitHub
+
+Naviguez dans le dossier du projet :
+
+```powershell
+cd "d:\DJO PL'K"
+```
+
+### Créer le repository local :
+```powershell
+git init
+git add .
+git commit -m "Ajout initial : Système de gestion BK Service complet"
+```
+
+### Ajouter le repository distant (remplacez l'URL par la vôtre) :
+```powershell
+git branch -M main
+git remote add origin https://github.com/VOTRE_USERNAME/bk-service.git
+git push -u origin main
+```
+
+---
+
+## ⚠️ Première fois sur GitHub ?
+
+Si GitHub vous demande de vous authentifier :
+
+1. **Avec HTTPS** : Entrez votre username et password GitHub
+   - OU utilisez un **Personal Access Token** (PAT) au lieu du mot de passe
+
+2. **Avec SSH** (plus sécurisé)  :
+   - Générez une clé SSH : https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-keypair-and-adding-it-to-the-ssh-agent
+   - Changez l'URL : `git remote set-origin ssh://git@github.com:VOTRE_USERNAME/bk-service.git`
+
+---
+
+## Fichiers qui seront uploadés
+
+✅ Tous les fichiers du projet :
+- `djo.html` - Authentification
+- `accueil.html` - Enregistrement camions
+- `enregistrement.html` - Gestion globale
+- `rapport.html` - Rapport quotidien
+- `djo.css` - Styles
+- `djo.js` - Logique JavaScript
+- `README.md` - Documentation
+
+---
+
+## ✅ Commandes essentielles Git
+
+### Après avoir modifié des fichiers :
+```powershell
+# Voir les changements
+git status
+
+# Ajouter les modifications
+git add .
+
+# Faire un commit
+git commit -m "Description des changements"
+
+# Pousser vers GitHub
+git push origin main
+```
+
+### Voir l'historique :
+```powershell
+git log --oneline
+```
+
+---
+
+## 🔗 Résultat Final
+
+Une fois fait, votre projet sera accessible à :
+```
+https://github.com/VOTRE_USERNAME/bk-service
+```
+
+Vous pouvez alors :
+- ✅ Le partager avec d'autres
+- ✅ Le cloner sur d'autres ordinateurs
+- ✅ Collaborer en équipe
+- ✅ Suivre l'historique des modifications
+
+---
+
+## 💡 Besoin d'aide ?
+
+- Documentation GitHub : https://docs.github.com
+- Git Guide : https://git-scm.com/book/fr/v2
+- Tutorial GitHub Desktop (interface graphique) : https://desktop.github.com
+
+---
+
+**Vous avez terminé ! Votre projet est maintenant prêt pour GitHub ! 🎉**

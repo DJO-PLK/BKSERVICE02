@@ -1,0 +1,26 @@
+# Git ignore file for BK Service project
+
+# Fichiers système OS
+.DS_Store
+Thumbs.db
+*.log
+
+# Fichiers d'IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Fichiers temporaires
+*.tmp
+*~
+.temp/
+
+# Fichiers de dépendances (si vous en ajoutez)
+node_modules/
+.npm
+
+# Fichiers de configuration privée
+.env
+.env.local
+config.private.js
